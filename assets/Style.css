@@ -1,0 +1,17 @@
+form{
+
+height: 400PX;
+width: 400PX;
+border:  1px solid black;
+margin: auto;
+
+
+}
+h1{
+    text-align: center;
+    color: blue;
+ 
+}
+label{
+    display: block;
+}
